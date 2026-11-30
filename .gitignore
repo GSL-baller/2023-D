@@ -76,7 +76,6 @@ Thumbs.db
 *.csv
 *.dat
 *.txt
-*.png
 *.jpg
 *.pdf
 test_data/
